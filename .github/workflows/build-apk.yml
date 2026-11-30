@@ -38,7 +38,7 @@ jobs:
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
       - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: canario-vpn-debug
           path: android/canario-vpn/app/build/outputs/apk/debug/app-debug.apk
